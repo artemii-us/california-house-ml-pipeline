@@ -1,0 +1,23 @@
+
+* text=auto
+
+*.py text
+*.md text
+*.txt text
+*.yaml text
+*.yml text
+*.json text
+*.csv text
+*.toml text
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.joblib binary
+*.pt binary
+*.pth binary
+*.pkl binary
+*.npz binary
+*.npz-data binary
