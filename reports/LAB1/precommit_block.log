@@ -1,0 +1,43 @@
+=== Pre-commit negative controls ===
+
+--- 1) style error ---
+ruff.................................................(no files to check)Skipped
+Detect secrets.......................................(no files to check)Skipped
+check for added large files..........................(no files to check)Skipped
+trim trailing whitespace.............................(no files to check)Skipped
+fix end of files.....................................(no files to check)Skipped
+
+--- 2) secret ---
+ruff.....................................................................Passed
+Detect secrets...........................................................Failed
+- hook id: detect-secrets
+- exit code: 1
+
+ERROR: Potential secrets about to be committed to git repo!
+
+Secret Type: Secret Keyword
+Location:    secret_leak.py:1
+
+Possible mitigations:
+  - For information about putting your secrets in a safer place, please ask in
+    #security
+  - Mark false positives with an inline `pragma: allowlist secret` comment
+
+If a secret has already been committed, visit
+https://help.github.com/articles/removing-sensitive-data-from-a-repository
+
+check for added large files..............................................Passed
+trim trailing whitespace.................................................Passed
+fix end of files.........................................................Passed
+
+--- 3) large file ---
+ruff.................................................(no files to check)Skipped
+Detect secrets...........................................................Passed
+check for added large files..............................................Failed
+- hook id: check-added-large-files
+- exit code: 1
+
+big.bin (600 KB) exceeds 500 KB.
+
+trim trailing whitespace.............................(no files to check)Skipped
+fix end of files.....................................(no files to check)Skipped
