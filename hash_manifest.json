@@ -1,0 +1,9 @@
+{
+  "files": [
+    {
+      "path": "data/raw/california_housing.csv",
+      "sha256": "94ef369b909f5c725340b512b7c9a05c1550a554b6592d29303990e3ba521a1f",
+      "size_bytes": 1895154
+    }
+  ]
+}
