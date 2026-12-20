@@ -1,0 +1,18 @@
+{
+  "features": [
+    "MedInc",
+    "HouseAge",
+    "AveRooms",
+    "AveBedrms",
+    "Population",
+    "AveOccup",
+    "Latitude",
+    "Longitude"
+  ],
+  "distance_method": "mahalanobis",
+  "distance_quantile": 0.99,
+  "confidence_quantile": 0.99,
+  "chunk_size": 1024,
+  "covariance_regularization": 1e-06,
+  "random_state": 42
+}

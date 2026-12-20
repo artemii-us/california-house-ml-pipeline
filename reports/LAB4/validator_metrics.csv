@@ -1,0 +1,3 @@
+mode,precision_reject,recall_reject,false_rejection_rate,roc_auc,rejected_fraction,n_samples
+full,0.9953366365491111,0.85375,0.016,0.92426728125,0.6862,10000
+chunked,0.9953366365491111,0.85375,0.016,0.92426728125,0.6862,10000

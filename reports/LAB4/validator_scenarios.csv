@@ -1,0 +1,6 @@
+scenario,rejection_rate,n
+in_distribution,0.016,2000
+mean_shift,1.0,2000
+foreign_values,1.0,2000
+outliers,0.509,2000
+flipped_target_model,0.906,2000
