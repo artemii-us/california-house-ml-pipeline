@@ -1,0 +1,162 @@
+[
+  {
+    "requests_total": 1104,
+    "requests_success": 1104,
+    "prediction_seconds_sum": 0.7942348530195886,
+    "uptime_seconds": 111.527,
+    "active_version": "v1",
+    "timestamp": "2026-12-20T20:59:47.895553+00:00"
+  },
+  {
+    "requests_total": 1104,
+    "requests_success": 1104,
+    "prediction_seconds_sum": 0.7942348530195886,
+    "uptime_seconds": 111.73,
+    "active_version": "v1",
+    "timestamp": "2026-12-20T20:59:48.098115+00:00"
+  },
+  {
+    "requests_total": 1104,
+    "requests_success": 1104,
+    "prediction_seconds_sum": 0.7942348530195886,
+    "uptime_seconds": 111.932,
+    "active_version": "v1",
+    "timestamp": "2026-12-20T20:59:48.300284+00:00"
+  },
+  {
+    "requests_total": 1104,
+    "requests_success": 1104,
+    "prediction_seconds_sum": 0.7942348530195886,
+    "uptime_seconds": 112.134,
+    "active_version": "v1",
+    "timestamp": "2026-12-20T20:59:48.502449+00:00"
+  },
+  {
+    "requests_total": 1104,
+    "requests_success": 1104,
+    "prediction_seconds_sum": 0.7942348530195886,
+    "uptime_seconds": 112.336,
+    "active_version": "v1",
+    "timestamp": "2026-12-20T20:59:48.704550+00:00"
+  },
+  {
+    "requests_total": 1104,
+    "requests_success": 1104,
+    "prediction_seconds_sum": 0.7942348530195886,
+    "uptime_seconds": 112.539,
+    "active_version": "v1",
+    "timestamp": "2026-12-20T20:59:48.906853+00:00"
+  },
+  {
+    "requests_total": 1104,
+    "requests_success": 1104,
+    "prediction_seconds_sum": 0.7942348530195886,
+    "uptime_seconds": 112.741,
+    "active_version": "v1",
+    "timestamp": "2026-12-20T20:59:49.109250+00:00"
+  },
+  {
+    "requests_total": 1104,
+    "requests_success": 1104,
+    "prediction_seconds_sum": 0.7942348530195886,
+    "uptime_seconds": 112.943,
+    "active_version": "v1",
+    "timestamp": "2026-12-20T20:59:49.311513+00:00"
+  },
+  {
+    "requests_total": 1104,
+    "requests_success": 1104,
+    "prediction_seconds_sum": 0.7942348530195886,
+    "uptime_seconds": 113.145,
+    "active_version": "v1",
+    "timestamp": "2026-12-20T20:59:49.513679+00:00"
+  },
+  {
+    "requests_total": 1104,
+    "requests_success": 1104,
+    "prediction_seconds_sum": 0.7942348530195886,
+    "uptime_seconds": 113.348,
+    "active_version": "v1",
+    "timestamp": "2026-12-20T20:59:49.715761+00:00"
+  },
+  {
+    "requests_total": 1104,
+    "requests_success": 1104,
+    "prediction_seconds_sum": 0.7942348530195886,
+    "uptime_seconds": 113.55,
+    "active_version": "v1",
+    "timestamp": "2026-12-20T20:59:49.917893+00:00"
+  },
+  {
+    "requests_total": 1104,
+    "requests_success": 1104,
+    "prediction_seconds_sum": 0.7942348530195886,
+    "uptime_seconds": 113.752,
+    "active_version": "v1",
+    "timestamp": "2026-12-20T20:59:50.120184+00:00"
+  },
+  {
+    "requests_total": 1104,
+    "requests_success": 1104,
+    "prediction_seconds_sum": 0.7942348530195886,
+    "uptime_seconds": 113.954,
+    "active_version": "v1",
+    "timestamp": "2026-12-20T20:59:50.322364+00:00"
+  },
+  {
+    "requests_total": 1104,
+    "requests_success": 1104,
+    "prediction_seconds_sum": 0.7942348530195886,
+    "uptime_seconds": 114.156,
+    "active_version": "v1",
+    "timestamp": "2026-12-20T20:59:50.524445+00:00"
+  },
+  {
+    "requests_total": 1104,
+    "requests_success": 1104,
+    "prediction_seconds_sum": 0.7942348530195886,
+    "uptime_seconds": 114.358,
+    "active_version": "v1",
+    "timestamp": "2026-12-20T20:59:50.726565+00:00"
+  },
+  {
+    "requests_total": 1104,
+    "requests_success": 1104,
+    "prediction_seconds_sum": 0.7942348530195886,
+    "uptime_seconds": 114.561,
+    "active_version": "v1",
+    "timestamp": "2026-12-20T20:59:50.928778+00:00"
+  },
+  {
+    "requests_total": 1104,
+    "requests_success": 1104,
+    "prediction_seconds_sum": 0.7942348530195886,
+    "uptime_seconds": 114.763,
+    "active_version": "v1",
+    "timestamp": "2026-12-20T20:59:51.131155+00:00"
+  },
+  {
+    "requests_total": 1104,
+    "requests_success": 1104,
+    "prediction_seconds_sum": 0.7942348530195886,
+    "uptime_seconds": 114.965,
+    "active_version": "v1",
+    "timestamp": "2026-12-20T20:59:51.333392+00:00"
+  },
+  {
+    "requests_total": 1104,
+    "requests_success": 1104,
+    "prediction_seconds_sum": 0.7942348530195886,
+    "uptime_seconds": 115.168,
+    "active_version": "v1",
+    "timestamp": "2026-12-20T20:59:51.535971+00:00"
+  },
+  {
+    "requests_total": 1104,
+    "requests_success": 1104,
+    "prediction_seconds_sum": 0.7942348530195886,
+    "uptime_seconds": 115.37,
+    "active_version": "v1",
+    "timestamp": "2026-12-20T20:59:51.738019+00:00"
+  }
+]
