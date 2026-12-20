@@ -6,7 +6,7 @@ from pydantic import BaseModel, Field
 
 class Regressor(StrEnum):
     Ridge = "Ridge"
-    HubberRegressor = "HuberRegressor"
+    HuberRegressor = "HuberRegressor"
 
 
 class ExperimentConfig(BaseModel):
