@@ -1,0 +1,73 @@
+{
+  "variant": 4,
+  "dataset": "California Housing",
+  "similar": {
+    "mode": "similar",
+    "n_samples": 5000,
+    "random_state": 42,
+    "noise_scale": 0.0,
+    "mean_shifts": {},
+    "target_shift": 0.0
+  },
+  "random": {
+    "mode": "random",
+    "n_samples": 5000,
+    "random_state": 42,
+    "noise_scale": 0.0,
+    "mean_shifts": {},
+    "target_shift": 0.0
+  },
+  "drift_example": {
+    "mode": "similar",
+    "n_samples": 5000,
+    "random_state": 42,
+    "noise_scale": 0.05,
+    "mean_shifts": {
+      "MedInc": 1.0,
+      "Latitude": 0.5
+    },
+    "target_shift": 0.25
+  },
+  "feature_ranges": {
+    "MedInc": [
+      0.4999,
+      15.0001
+    ],
+    "HouseAge": [
+      1.0,
+      52.0
+    ],
+    "AveRooms": [
+      0.8461538461538461,
+      141.9090909090909
+    ],
+    "AveBedrms": [
+      0.3333333333333333,
+      34.06666666666667
+    ],
+    "Population": [
+      3.0,
+      35682.0
+    ],
+    "AveOccup": [
+      0.6923076923076923,
+      1243.3333333333333
+    ],
+    "Latitude": [
+      32.54,
+      41.95
+    ],
+    "Longitude": [
+      -124.35,
+      -114.31
+    ],
+    "MedHouseVal": [
+      0.14999,
+      5.00001
+    ]
+  },
+  "hashes": {
+    "similar": "b04f6d38aadc7deb50fee7602be7016e34f01a1d1b6a27ef6beea349a306b6da",
+    "random": "e552857973993e598366524ddd9158e9a28636b908b84b382873a3fdb225c74d"
+  }
+}
